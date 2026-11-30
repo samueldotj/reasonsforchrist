@@ -615,7 +615,7 @@ dependencies = [
 [[package]]
 name = "trinity-core"
 version = "0.1.0"
-source = "git+https://github.com/samueldotj/trinity.git?branch=main#2505373b068c35441d34d60176b9b6528046b058"
+source = "git+https://github.com/samueldotj/trinity.git?branch=main#20f856543f94e77ae1a588051075eba8b140518a"
 dependencies = [
  "serde_json",
 ]
